@@ -1,0 +1,11 @@
+# Puzzle inputs (keep personal inputs private)
+input.txt
+input-*.txt
+*.input
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
