@@ -1,12 +1,6 @@
 <div align="center">
 
-<pre>
-        .       *          .             *
-   *          .       ❄
-             ADVENT / 2026
-     ─────────────────────────────
-        TWENTY-FIVE DAYS IN THE COLD
-</pre>
+<img src="https://raw.githubusercontent.com/ADxSD-143/advent-of-code-2026/main/assets/advent-terminal.svg" width="100%" alt="Animated winter terminal — Advent of Code 2026" />
 
 # Advent of Code 2026
 
@@ -14,14 +8,6 @@
 
 Not a collection of copied answers. A record of the ideas, wrong turns,
 small discoveries, and cleaner solutions behind each star.
-
-<br>
-
-| 01 — 25 | 02 / 25 | 04 / 50 |
-|:---:|:---:|:---:|
-| **PUZZLES** | **DAYS CLEARED** | **STARS EARNED** |
-
-<br>
 
 [ SOLUTIONS ](days/) &nbsp; · &nbsp; [ PROGRESS ](progress.md) &nbsp; · &nbsp; [ FIELD NOTES ](LEARNING_LOG.md) &nbsp; · &nbsp; [ CONCEPTS ](concepts/)
 
@@ -68,22 +54,35 @@ The [progress tracker](progress.md) is the source of truth for completion.
 ```text
 advent-of-code-2026/
 │
+├── assets/
+│   └── advent-terminal.svg   # Animated winter terminal header
+│
 ├── days/
 │   ├── day-01/
-│   │   ├── README.md       # Problem, reasoning, complexity
+│   │   ├── README.md         # Problem, reasoning, complexity
 │   │   ├── part-1.py
 │   │   ├── part-2.py
-│   │   └── notes.md        # Scratchpad and observations
+│   │   └── notes.md          # Scratchpad and observations
 │   ├── day-02/
 │   │   └── ...
 │   └── day-XX/
 │
-├── concepts/               # Patterns worth reusing
-├── templates/              # A starting point for each new day
-├── progress.md             # The 25-day scorecard
-├── LEARNING_LOG.md         # A chronological record of the journey
+├── concepts/                 # Patterns worth reusing
+├── templates/                # Reusable notebook layouts
+├── progress.md               # The 25-day scorecard
+├── LEARNING_LOG.md           # A chronological record
 └── README.md
 ```
+
+## The template shelf
+
+Don't start every note from a blank page. Pick a format, copy it, and make it yours.
+
+| Template | Use it for |
+|---|---|
+| [Daily puzzle sheet](templates/day-template.md) | Full write-up for both parts, verification and complexity |
+| [Concept card](templates/concept-template.md) | A reusable algorithm, data structure or Python idea |
+| [Solve session](templates/solve-session-template.md) | Rough attempts, debugging trail and next steps |
 
 ## How a day gets solved
 
@@ -126,12 +125,6 @@ A star only goes on the board after the sample and personal input are verified. 
 
 <div align="center">
 
-<pre>
-       ❄  one problem at a time  ❄
-
-       [  KEEP THE TERMINAL WARM  ]
-</pre>
-
-*Built during Advent 2026 — with Python, patience, and a little winter spirit.*
+*One problem at a time. Keep the terminal warm.*
 
 </div>
