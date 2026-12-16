@@ -26,6 +26,6 @@ All official examples were checked against the implementations:
 ## Personal result status
 
 - Part 1: 3600 (reported as accepted).
-- Part 2: pending personal-input execution and submission.
+- Part 2: accepted and submitted on Advent of Code; numerical answer not recorded here.
 
 Personal input is deliberately not stored in this repository.
