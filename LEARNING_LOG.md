@@ -9,7 +9,7 @@ Copy this section for each solve session:
 ### 2026-12-11 · Day 01 — Dusty Shed
 
 - **Puzzle link:** [Advent of Code 2026 — Day 1](https://adventofcode.com/2026/day/1)
-- **Parts completed:** Part 1 accepted; Part 2 implementation and sample documented, personal submission status not recorded.
+- **Parts completed:** Both parts accepted and submitted on Advent of Code.
 - **Key observation:** The task is driven by ID frequencies. Count each distinct ID once in a frequency table, select IDs by occurrence count, then multiply the ID values.
 - **Initial approach:** Count the occurrences of every container ID.
 - **Final approach:** Use Python's `collections.Counter`; Part 1 selects the three most-common IDs, while Part 2 sorts distinct IDs by frequency in ascending order and selects the first three.
@@ -18,10 +18,10 @@ Copy this section for each solve session:
 - **Auxiliary space (P1 / P2):** O(u) / O(u), for the frequency table and sorted distinct-ID list.
 - **Bug or failed attempt:** The product uses the selected ID values, not their occurrence counts.
 - **Most important lesson:** Frequency determines which IDs qualify; the IDs themselves are the values multiplied together.
-- **What to revisit:** Confirm and record the personal Part 2 answer and submission if it has been completed.
+- **What to revisit:** Compare the top-k selection in Part 1 with the ascending frequency sort in Part 2.
 
-**Part 1 answer:** 26547168 (reported as accepted).  
-**Part 2 answer:** Personal result not recorded.
+**Part 1 answer:** 26547168 (accepted).  
+**Part 2 answer:** Accepted and submitted; numerical answer not recorded.
 
 **Detailed solution:** [Day 01 — Dusty Shed](days/day-01/)
 
@@ -59,10 +59,9 @@ Copy this section for each solve session:
 - **Most important lesson:** A repeating infinite sequence can be represented by a small modular state. In Part 2, the greedy choice must be recalculated after every move because the robot's current position changes.
 - **What to revisit:** Preserve the distinction between fixed-order simulation (Part 1) and adaptive greedy selection (Part 2).
 
-**Part 1 answer:** 3600 (reported as accepted).  
+**Part 1 answer:** 3600 (accepted).  
 **Part 2 answer:** Accepted and submitted; numerical answer not recorded in this log.
 
 **Detailed solution:** [Day 02 — Fulminating Farmland](days/day-02/)
 
 ---
-
