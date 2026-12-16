@@ -5,7 +5,7 @@ One row per puzzle. Mark a part complete only after checking its sample and pers
 | Day | Part 1 | Part 2 | Main topic | Day notes |
 |---:|:---:|:---:|---|---|
 | 01 | ⬜ | ⬜ | — | [Open](days/day-01/) |
-| 02 | ⬜ | ⬜ | — | [Open](days/day-02/) |
+| 02 | ⭐ | 🟡 | Modular arithmetic, greedy algorithms | [Open](days/day-02/) |
 | 03 | ⬜ | ⬜ | — | [Open](days/day-03/) |
 | 04 | ⬜ | ⬜ | — | [Open](days/day-04/) |
 | 05 | ⬜ | ⬜ | — | [Open](days/day-05/) |
@@ -33,9 +33,9 @@ One row per puzzle. Mark a part complete only after checking its sample and pers
 ## ⭐ Scoreboard
 
 - **Days with both parts complete:** 0 / 25
-- **Stars earned:** 0 / 50
+- **Stars earned:** 1 / 50
 - **Current streak:** 0 days
-- **Last updated:** YYYY-MM-DD
+- **Last updated:** 2026-12-16
 
 ## Status key
 
@@ -43,4 +43,4 @@ One row per puzzle. Mark a part complete only after checking its sample and pers
 - 🟡 In progress
 - ⭐ Solved and verified
 
-> Keep this tracker honest. Update a star only after the solution passes the official example and your personal puzzle input. Add the main algorithm/data-structure topic after writing the day's notes.
+> Keep this tracker honest. Update a star only after the solution passes the official example and your personal input. Add the main algorithm/data-structure topic after writing the day's notes.
