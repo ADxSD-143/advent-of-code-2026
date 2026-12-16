@@ -2,9 +2,10 @@
 
 - **Puzzle:** [Advent of Code 2026 — Day 1](https://adventofcode.com/2026/day/1)
 - **Language:** Python 3
-- **Part 1 status:** Accepted
-- **Part 2 status:** Personal result not recorded in this repository yet
+- **Part 1 status:** Accepted ⭐
+- **Part 2 status:** Accepted ⭐
 - **Part 1 answer:** **26547168**
+- **Part 2 answer:** Accepted; numerical answer not recorded
 
 ## 1. Problem summary
 
@@ -75,7 +76,7 @@ The three most-common IDs are 76, 57, and 43.
 ```
 
 - [x] Sample result checked: **186276**
-- [x] Personal answer reported as accepted
+- [x] Personal answer accepted
 - **Personal answer:** **26547168**
 
 ### Complexity analysis
@@ -115,8 +116,8 @@ The three least-common IDs in the sample are 45, 78, and 55.
 ```
 
 - [x] Sample result checked: **193050**
-- [ ] Personal input result and submission recorded
-- **Personal answer:** Not recorded yet
+- [x] Personal input submitted and accepted ⭐
+- **Personal answer:** Accepted; numerical value not recorded
 
 ### Complexity analysis
 
@@ -137,6 +138,7 @@ Let:
 | Main tool | `Counter.most_common(3)` | Sort frequency pairs ascending |
 | Time | O(n + u) | O(n + u log u) |
 | Auxiliary space | O(u) | O(u) |
+| Status | ⭐ Accepted | ⭐ Accepted |
 
 ## 6. Learning notes
 
@@ -144,7 +146,7 @@ Let:
 - **Python features:** `collections.Counter`, `Counter.most_common()`, `sorted()`, `math.prod()`, list comprehensions, `pathlib.Path`.
 - **Key insight:** Count first, select IDs by their frequencies, then multiply the ID values—not the frequencies.
 - **Part 2 insight:** The same frequency table supports the opposite query by sorting counts in ascending order.
-- **What to revisit:** Record the personal Part 2 answer once its input run and Advent of Code submission are confirmed.
+- **Completion:** Both parts have been submitted and accepted on Advent of Code.
 
 ## 7. Running the solutions
 
@@ -159,4 +161,4 @@ python days/day-01/part-2.py
 
 ---
 
-*Part 1 is recorded as accepted. Part 2's sample is verified; its personal result is intentionally left blank until confirmed.*
+*Both parts are complete. Two stars earned for Day 01.*
