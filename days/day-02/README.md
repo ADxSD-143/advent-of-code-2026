@@ -2,8 +2,8 @@
 
 - **Date worked on:** 2026-12-16
 - **Puzzle:** [Advent of Code 2026 — Day 2](https://adventofcode.com/2026/day/2)
-- **Status:** Part 1 answer confirmed; Part 2 implementation sample-verified
-- **Stars:** 1 / 2 confirmed
+- **Status:** Both parts accepted and submitted on Advent of Code
+- **Stars:** 2 / 2
 - **Language:** Python 3
 
 ## 1. Problem summary
@@ -146,8 +146,8 @@ Let `n` be the number of instructions and let `k = 6` be the fixed number of col
 | `roygbvroygbvroygbv` | 103 | 103 |
 
 - [x] Official examples checked
-- [ ] Personal input answer calculated and submitted
-- **Part 2 answer:** Pending — not recorded until the personal input result is verified.
+- [x] Personal input answer calculated and submitted
+- **Part 2 answer:** Accepted and submitted; numerical answer not recorded in this README.
 
 ## 6. Part 1 vs Part 2
 
@@ -183,4 +183,4 @@ The scripts read `input.txt` from their own folder.
 
 ---
 
-*Keep the answer record honest: Part 1 is confirmed as 3600; Part 2 remains pending until the personal input result is available.*
+*Both parts have been accepted and submitted. The Part 2 numerical answer was not included in the learning notes.*
