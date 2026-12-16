@@ -24,4 +24,24 @@ Copy this section for each solve session:
 
 ---
 
-_No entries yet. Add an entry after a puzzle-solving session; do not guess missing details._
+### 2026-12-16 · Day 02 — Fulminating Farmland
+
+- **Puzzle link:** [Advent of Code 2026 — Day 2](https://adventofcode.com/2026/day/2)
+- **Parts completed:** Part 1 answer confirmed; Part 2 implementation completed and official examples checked, personal input result pending.
+- **Key observation:** The waypoint sequence repeats every six positions, so the current colour is `position % 6`. A zero modular distance means the next occurrence is six steps away.
+- **Initial approach:** Simulate the robot's movement while tracking its absolute position.
+- **Final approach:** Part 1 uses a single pass over the fixed instruction sequence. Part 2 maintains colour frequencies and greedily selects the available instruction with the greatest current forward distance.
+- **Algorithm / data structure:** Modular arithmetic, simulation, greedy selection, frequency dictionary.
+- **Time complexity (P1 / P2):** O(n) / O(n), where n is the number of instructions and the six-colour alphabet is constant.
+- **Auxiliary space (P1 / P2):** O(1) / O(1), excluding the input; Part 2 stores exactly six frequency counters.
+- **Bug or failed attempt:** The first distance expression needed an explicit zero-distance correction so the robot never stays on its current waypoint.
+- **Most important lesson:** A repeating infinite sequence can be represented by a small modular state. In Part 2, the greedy choice must be recalculated after every move because the robot's current position changes.
+- **What to revisit:** Run Part 2 against the personal input and submit the resulting answer. Do not record a Part 2 star until accepted.
+
+**Part 1 answer:** 3600 (reported as accepted).  
+**Part 2 answer:** Pending personal-input execution and submission.
+
+**Detailed solution:** [Day 02 — Fulminating Farmland](days/day-02/)
+
+---
+
