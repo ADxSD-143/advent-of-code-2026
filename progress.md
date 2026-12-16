@@ -4,8 +4,8 @@ One row per puzzle. Mark a part complete only after checking its sample and pers
 
 | Day | Part 1 | Part 2 | Main topic | Day notes |
 |---:|:---:|:---:|---|---|
-| 01 | ⬜ | ⬜ | — | [Open](days/day-01/) |
-| 02 | ⭐ | 🟡 | Modular arithmetic, greedy algorithms | [Open](days/day-02/) |
+| 01 | ⭐ | 🟡 | Frequency counting, hash maps, sorting | [Open](days/day-01/) |
+| 02 | ⭐ | ⭐ | Modular arithmetic, greedy algorithms | [Open](days/day-02/) |
 | 03 | ⬜ | ⬜ | — | [Open](days/day-03/) |
 | 04 | ⬜ | ⬜ | — | [Open](days/day-04/) |
 | 05 | ⬜ | ⬜ | — | [Open](days/day-05/) |
@@ -32,8 +32,8 @@ One row per puzzle. Mark a part complete only after checking its sample and pers
 
 ## ⭐ Scoreboard
 
-- **Days with both parts complete:** 0 / 25
-- **Stars earned:** 1 / 50
+- **Days with both parts complete:** 1 / 25
+- **Stars earned:** 3 / 50
 - **Current streak:** 0 days
 - **Last updated:** 2026-12-16
 
