@@ -1,118 +1,120 @@
-# Day XX — Puzzle Title
+<div align="center">
 
-- **Date solved:** YYYY-MM-DD
-- **Puzzle:** [Advent of Code — Day XX](PASTE_PUZZLE_URL)
-- **Status:** Not started / Part 1 complete / Both parts complete
-- **Stars:** 0 / 1 / 2
-- **Language:** Python 3
+# DAY XX / PUZZLE TITLE
 
-## 1. Problem summary
+**[ PUZZLE LINK ](PASTE_PUZZLE_URL)**
 
-Explain the puzzle in your own words. What is given, and what must be calculated or returned?
+| DATE | LANGUAGE | STATUS | STARS |
+|:---:|:---:|:---:|:---:|
+| YYYY-MM-DD | Python 3 | Not started | 0 / 2 |
 
-## 2. Input analysis
+*One-line description of the puzzle's central challenge.*
 
-- **Input format:**
-- **Important constraints:**
-- **Useful observations:**
-- **Potential edge cases:**
-
-## 3. Part 1
-
-### Approach
-
-Explain the reasoning step by step. Start with the simplest correct idea, then explain any optimisation.
-
-### Algorithm
-
-1. 
-2. 
-3. 
-
-### Implementation
-
-See [part-1.py](part-1.py).
-
-### Complexity analysis
-
-Let:
-- **n** = 
-- **m** = 
-
-| Metric | Complexity | Reason |
-|---|---|---|
-| Time | O(...) | Explain the loops, operations, and dominant term. |
-| Auxiliary space | O(...) | Explain the extra data structures and memory used. |
-
-If relevant, mention best/worst-case behaviour. State whether input storage is excluded.
-
-### Verification
-
-- [ ] Official sample produces the expected result
-- [ ] Personal puzzle input produces the submitted answer
-- [ ] Edge cases checked
-- **Final answer:** 
-
-## 4. Part 2
-
-### What changed from Part 1?
-
-Explain the new requirement. Can Part 1 be reused, or does the algorithm need to change?
-
-### Approach
-
-Explain the key insight and why the approach is correct.
-
-### Algorithm
-
-1. 
-2. 
-3. 
-
-### Implementation
-
-See [part-2.py](part-2.py).
-
-### Complexity analysis
-
-Let:
-- **n** = 
-- **m** = 
-
-| Metric | Complexity | Reason |
-|---|---|---|
-| Time | O(...) | Explain the dominant operations. |
-| Auxiliary space | O(...) | Explain the additional memory used. |
-
-### Verification
-
-- [ ] Official sample produces the expected result
-- [ ] Personal puzzle input produces the submitted answer
-- [ ] Edge cases checked
-- **Final answer:** 
-
-## 5. Part 1 vs Part 2
-
-| Aspect | Part 1 | Part 2 |
-|---|---|---|
-| Main idea | | |
-| Time complexity | | |
-| Auxiliary space | | |
-| What changed? | | |
-
-## 6. Learning notes
-
-- **Data structures / algorithms used:**
-- **Python features used:**
-- **New concept learned:**
-- **Mistake or failed attempt:**
-- **How I debugged it:**
-- **Possible optimisation:**
-
-## 7. Reflection
-
-What was the hardest part? What is the one insight worth remembering for another problem?
+</div>
 
 ---
 
-*Do not fill in answers or complexity estimates until they have been verified against the actual code and puzzle.*
+## 00 — Briefing
+
+**In my own words:** What is the input, and what must be found?
+
+**Input shape:**  
+**Constraints that matter:**  
+**First observations:**  
+**Edge cases to keep in mind:**
+
+## 01 — Part One
+
+> State the key observation before describing the code.
+
+### Approach
+
+Explain the reasoning in small steps. Mention why this approach is correct.
+
+### Steps
+
+1. 
+2. 
+3. 
+
+**Implementation:** [part-1.py](part-1.py)
+
+### Complexity
+
+Let:
+- **n** = 
+- **m** = 
+
+| Measure | Cost | Why |
+|---|---|---|
+| Time | O(...) | Explain the dominant operations. |
+| Auxiliary space | O(...) | Explain the extra memory; say whether input storage is excluded. |
+
+### Checkpoint
+
+- [ ] Official sample verified
+- [ ] Personal input verified
+- [ ] Edge cases considered
+- **Accepted answer:** Not recorded
+
+## 02 — Part Two
+
+**The twist:** What changed from Part One?
+
+### Approach
+
+Can the first solution be reused? If not, what new insight changes the algorithm?
+
+### Steps
+
+1. 
+2. 
+3. 
+
+**Implementation:** [part-2.py](part-2.py)
+
+### Complexity
+
+Let:
+- **n** = 
+- **m** = 
+
+| Measure | Cost | Why |
+|---|---|---|
+| Time | O(...) | Explain the dominant operations. |
+| Auxiliary space | O(...) | Explain the extra memory. |
+
+### Checkpoint
+
+- [ ] Official sample verified
+- [ ] Personal input verified
+- [ ] Edge cases considered
+- **Accepted answer:** Not recorded
+
+## 03 — Side by side
+
+| | Part One | Part Two |
+|---|---|---|
+| Main idea | | |
+| Time | | |
+| Auxiliary space | | |
+| What changed? | | |
+
+## 04 — Field notes
+
+- **Pattern / data structure:**
+- **Python feature worth remembering:**
+- **What I tried first:**
+- **What failed and why:**
+- **The moment it clicked:**
+- **What I would improve next time:**
+
+---
+
+<div align="center">
+
+*Close the notebook. Keep the lesson.*
+
+</div>
+
+> Only record an answer after it has been accepted. Never invent timings, complexity, or personal results.
