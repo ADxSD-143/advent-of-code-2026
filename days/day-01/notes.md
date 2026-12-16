@@ -1,6 +1,5 @@
 # Day 01 — Working Notes
 
-<badge-placeholder>
 ## Core idea
 
 The input is a list of container IDs. Repeated IDs matter because their frequencies determine which IDs are selected.
